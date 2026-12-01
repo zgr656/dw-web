@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的学习生活</title>
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    html, body {
+        width: 100%;
+        height: 100%;
+    }
+    body {
+        background-image: url("../image/bg.jpg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+    }
+    .full-screen {
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 20px;
+    }
+    img {
+    max-width: 90%;
+    border-radius: 12px; /* 给照片加一点圆角，更像你第一张图的效果 */
+    transition: transform 0.3s ease; /* 添加平滑过渡动画 */
+    cursor: pointer; /* 鼠标放上去变成小手 */
+    }
+
+    img:hover {
+        transform: scale(1.08); /* 鼠标悬停时放大1.08倍，数字可以自己调 */
+        z-index: 10; /* 保证放大时不被旁边的图片挡住 */
+        position: relative; /* 配合z-index使用 */
+    }
+    a {
+    display: inline-block;
+    background-color: #555555; /* 按钮背景色（深灰） */
+    color: #ffffff; /* 字体颜色（白色） */
+    text-decoration: none; /* 去除链接默认的下划线 */
+    padding: 10px 25px; /* 上下内边距10px，左右25px，让按钮看起来更宽 */
+    border-radius: 20px; /* 设置圆角，数值越大越圆，20px近似胶囊状 */
+    margin: 10px 8px; /* 保持你原来的外边距 */
+    font-size: 15px; /* 调整一下字体大小 */
+    transition: background-color 0.3s; /* 添加鼠标悬停时的平滑过渡效果 */
+}
+
+/* 添加鼠标悬停时的效果（可选，让体验更好） */
+a:hover {
+    background-color: #333333; /* 鼠标放上去时颜色变深 */
+}
+</style>
+</head>
+<body>
+<div class="full-screen">
+    <h2>我的学习生活</h2>
+    <p>大学生活充实丰富，却也不乏乐趣。</p >
+    <div style="display:flex;gap:10px;">
+    <img src="../image/daxue1.jpg" alt="头像" height="250" width="250">
+    <img src="../image/daxue2.jpg" alt="头像" height="250" width="250">
+    </div>
+    <br><br>
+    <div style="display:flex;gap:10px;">
+    <img src="../image/daxue3.jpg" alt="头像" height="250" width="250">
+    <img src="../image/daxue4.jpg" alt="头像" height="250" width="250">
+    </div>
+    <a href="../index.html ">返回主页</a >
+</div>
+</body>
+</html>
