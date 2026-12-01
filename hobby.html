@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>我的爱好</title>
+    <style>
+        /* 基础设置 */
+        body { background: url(../image/bg.jpg) center/cover fixed; text-align: center; font-family: sans-serif; padding:80px 20px 20px; color: #fff; }
+        h2, p { text-shadow: 1px 1px 4px #000; }
+        
+        /* 1. 核心画廊布局：左右排列 */
+        .gallery { display: flex; justify-content: center; gap: 15px; margin-top: 20px; }
+        
+        /* 通用图片特效 */
+        img { border-radius: 12px; box-shadow: 0 6px 15px rgba(0,0,0,0.4); transition: 0.3s; object-fit: cover; }
+        img:hover { transform: scale(1.03); }
+
+        /* 2. 左右两侧的竖图 */
+        .side { width: 220px; height: 420px; }
+        
+        /* 3. 中间的上下容器 */
+        .center { display: flex; flex-direction: column; gap: 15px; height: 420px; }
+        
+        /* 中间的横图自动平分高度 */
+        .center img { width: 100%; height:202px; }
+        
+        /* 按钮美化 */
+        a { display: inline-block; margin: 25px 10px 10px; padding: 10px 25px; background: rgba(0,0,0,0.6); color: #fff; text-decoration: none; border-radius: 30px; transition: 0.3s; }
+        a:hover { background: #fff; color: #000; }
+
+        /* 手机端适配：屏幕太窄时自动变成上下排布 */
+        @media (max-width: 800px) {
+            .gallery { flex-direction: column; align-items: center; height: auto; }
+            .center { height: auto; }
+            .side { width: 100%; max-width: 420px; height: 300px; }
+            .center img { width: 100%; max-width: 420px; height: 200px; }
+        }
+    </style>
+</head>
+<body>
+    <h2>我的爱好</h2>
+    <p>爱打游戏，吃美食的大学生一枚。</p >
+
+    <!-- 图片画廊 -->
+    <div class="gallery">
+        <!-- 左侧：美食竖图 -->
+        <img src="../image/aihao1.jpg" class="side" alt="烧烤">
+        
+        <!-- 中间：上下两张横图 -->
+        <div class="center">
+            <img src="../image/aihao4.jpg" alt="风景">
+            <img src="../image/aihao3.jpg" alt="游戏战绩">
+        </div>
+        
+        <!-- 右侧：美食竖图 -->
+        <img src="../image/aihao2.jpg" class="side" alt="干锅">
+    </div>
+
+    <!-- 底部按钮 -->
+    <div>
+        <a href="../index.html ">返回主页</a >
+        <a href="home.html">我的家乡</a >
+    </div>
+</body>
+</html>

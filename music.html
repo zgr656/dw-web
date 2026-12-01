@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的歌单</title>
+    <style> 
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    html, body {
+        width: 100%;
+        height: 100%;
+    }
+    body {
+        background-image: url("../image/bg.jpg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+    }
+    .full-screen {
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 20px;
+    }
+    img {
+        max-width: 90%;
+        height: auto;
+    }
+   a {
+    display: inline-block;
+    background-color: #555555; /* 按钮背景色（深灰） */
+    color: #ffffff; /* 字体颜色（白色） */
+    text-decoration: none; /* 去除链接默认的下划线 */
+    padding: 10px 25px; /* 上下内边距10px，左右25px，让按钮看起来更宽 */
+    border-radius: 20px; /* 设置圆角，数值越大越圆，20px近似胶囊状 */
+    margin: 10px 8px; /* 保持你原来的外边距 */
+    font-size: 15px; /* 调整一下字体大小 */
+    transition: background-color 0.3s; /* 添加鼠标悬停时的平滑过渡效果 */
+}
+
+/* 添加鼠标悬停时的效果（可选，让体验更好） */
+a:hover {
+    background-color: #333333; /* 鼠标放上去时颜色变深 */
+}
+</style>
+</head>
+<body>
+<div class="full-screen">
+    <h2>我的歌单</h2>
+    <div style="display:flex;gap:10px;">
+    <img src="../image/gedan1.jpg" alt="歌单" height="450" width="250">
+    <img src="../image/gedan2.jpg" alt="歌单" height="450" width="250">
+    <img src="../image/gedan3.jpg" alt="歌单" height="450" width="250">
+    </div>
+    <p>我喜欢听轻音乐，这是我的歌单。</p >
+    <a href="../index.html ">返回主页</a >
+    <a href="hobby.html">我的爱好</a >
+</div>
+</body>
+</html>
